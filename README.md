@@ -16,6 +16,9 @@ UD Paumari TueCL treebank is a manually annotated treebank of example sentences 
 
 # Changelog
 
+* 2026-11-27 v2.20
+  * Replaced ':' with '=' and fixed typos in sentence-level metadata
+
 * 2024-05-15 v2.14
   * Initial release in Universal Dependencies.
 
